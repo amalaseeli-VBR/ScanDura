@@ -1,0 +1,34 @@
+
+
+sudo apt update
+sudo apt install -y \
+    python3-pip \
+    python3-dev \
+    freetds-bin freetds-dev \
+    unixodbc unixodbc-dev \
+    python3-evdev \
+    libpq-dev \
+    python3-rpi.gpio
+
+
+pip install evdev
+pip install pyyaml
+pip install pyautogui
+
+
+sudo apt install -y unixodbc unixodbc-dev odbcinst tdsodbc freetds-bin
+sudo apt install -y python3-rpi.gpio
+pip3 install pyodbc
+
+sudo usermod -aG input,audio visualai
+
+#for audio speaker
+# sudo apt-get update
+# sudo apt-get install -y espeak-ng libespeak-ng1 libespeak-ng-dev python3-pyaudio 
+# pip install pyttsx3
+
+
+sudo apt-get install -y libasound2 libasound2-dev build-essential python3-dev
+pip install --no-cache-dir simpleaudio
+
+

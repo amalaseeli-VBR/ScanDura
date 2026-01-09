@@ -1,0 +1,32 @@
+{
+    "Device_id": "PI-01",
+    "user_id": "default_user",
+    
+    "scanner_user_map": {
+        "event-kbd": "warehouse_user"
+    },
+
+    "scanner_device_filter": "",
+
+    "Table_name": "Do_Co_Scanning_Data",
+
+    "Starting_entry_no": 1,
+    
+    "db_save_interval" : 2,    
+   
+    "log_file_path": "Scanning/scan_data.log" ,
+    "state_file": "Scanning/scanner_state.json",
+    "spool_file": "Scanning/spool_data.jsonl",
+    "spool_offset_file": "Scanning/spool.offset",
+
+    "Scanner_timeout_seconds": 300,
+    "SPEAKER_ENABLED": true,
+    "db_heartbeat_interval_sec": 10,
+    "voice_files": {
+        "device_ready": "sounds/device_ready.wav",
+        "network_lost": "sounds/network_lost.wav"
+    },
+
+    "Summary_post_entry": 1
+
+}
